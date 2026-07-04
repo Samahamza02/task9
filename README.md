@@ -3,4 +3,4 @@ search tassk
 بس اول ما بنغير و نعمل ابديد بتبقي Differential Backup و كل حاجة بنعملها  بتبقي Transaction log 
 
 /////////////
-job background تاسك تتعمل كل وقت معاين انا اللي بحددو يعمي مثلان اعملي differential backup كل مدة معينة
+job background تاسك تتعمل كل وقت معاين انا اللي بحددو يعني مثلا اعملي differential backup كل مدة معينة
